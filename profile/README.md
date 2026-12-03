@@ -113,3 +113,7 @@ Have questions or ideas?
 ---
 
 > _Maintained by volunteers, for the APDA community._
+
+## Post-quantum migration
+
+See the [rollout inventory and verification procedure](https://github.com/APDA-Tech-Committee/.github/blob/main/security/post-quantum-migration.md).
