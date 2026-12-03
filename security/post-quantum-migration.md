@@ -53,3 +53,15 @@ plan signature rotation. Existing Ed25519 and RSA authentication keys are
 classical. Test issuance, verification, trust distribution, rollback and
 renewal before switching a production certificate or SSH authentication method.
 [OpenSSH post-quantum guidance](https://www.openssh.org/pq.html)
+
+## Public handshake baseline
+
+On December 3, 2026, certificate-verified TLS 1.3 probes negotiated
+X25519MLKEM768 at results.apda.online, apda.online, nu-tab.com, the committee
+blog's Cloud Run frontend, and api.digitalocean.com. Each used an ECDSA
+handshake signature. This establishes the public-edge baseline.
+
+api.stripe.com and nyc3.digitaloceanspaces.com rejected a hybrid-only offer
+during the same probes. Both accepted a classical X25519 offer and used RSA-PSS
+handshake signatures. Keep compatible client settings for those services
+and recheck vendor support before requiring hybrid key exchange on those links.
